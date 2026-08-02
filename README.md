@@ -64,11 +64,14 @@ Use slicers to dynamically explore the data and gain deeper insights.
 
 ## 📸 Dashboard Preview
 
-> Add dashboard screenshots here for a visual showcase.
+<img width="1892" height="645" alt="image" src="https://github.com/user-attachments/assets/2a3e556e-e098-41b6-a29e-046cb753ff7d" />
 
-Example:
+<img width="1873" height="639" alt="image" src="https://github.com/user-attachments/assets/ea3eca20-1739-488b-b949-8d1903fea351" />
 
-![Dashboard Screenshot](dashboard_screenshot.png)
+<img width="965" height="589" alt="image" src="https://github.com/user-attachments/assets/caf2fdb3-da87-4cbc-80a0-aa5c9d2c4e74" />
+
+
+
 
 ---
 
